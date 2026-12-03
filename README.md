@@ -13,7 +13,7 @@
 
 | Project | Key Focus & Business Value | Stack |
 | :--- | :--- | :--- |
-| **[E-Commerce Sales Analysis](https://colab.research.google.com/drive/1VsBGucb9vMoYN0Bk1f0J_ezqXt_HaLHo)** | End-to-end analysis of KPIs, conversion rates, revenue trends, and market segmentation with interactive executive dashboards. | `SQL`, `Python`, `Tableau` |
+| **[E-Commerce Sales Analysis](https://colab.research.google.com/drive/1VsBGucb9vMoYN0Bk1f0J_ezqXt_HaLHo)** ([GitHub](https://github.com/ViktoriiaOsinnia/ecommerce-sales-analysis)) | End-to-end analysis of KPIs, conversion rates, revenue trends, and market segmentation with interactive executive dashboards. | `SQL`, `Python`, `Tableau` |
 | **[Accounts & Email Metrics Dynamics](https://docs.google.com/document/d/1F1NRPyAaLyZJ9kIuFbPrbTYetn88lhovmjgRJAtQhTc/edit?tab=t.0)** | Built an analytical dataset to track account creation, email funnel engagement (sends, opens, clicks), and regional market performance. | `SQL`, `Looker Studio` |
 | **[A/B Test Analysis](https://colab.research.google.com/drive/1bMoHWtVBSE9eEKXFmUDwCkq-v6oq_nKR)** | Evaluated product experiment results using statistical significance testing, validated sample distribution, and visualized conversion lifts across segments. | `SQL`, `Python`, `Tableau` |
 | **[Global Sales Performance Analysis](https://colab.research.google.com/drive/1jX05MaStv29D-oLavC1ZSJ8aMkM6xGhY?usp=sharing)** | Integrated and cleaned three multi-channel datasets (online & retail) to uncover revenue trends, top products, and regional growth opportunities. | `Python (Pandas)` |
