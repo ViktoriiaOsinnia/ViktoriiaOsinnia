@@ -1,23 +1,10 @@
-## Hi there 👋
+## Hi there, I'm Viktoriia Osinnia 👋
 
-# Вікторія Осіння — Data / Product Analyst
+## Data/Product Analyst
 
-Аналітик даних із бекграундом у фармацевтичному R&D. Спеціалізуюся на продуктових метриках, A/B-тестуванні, когортному аналізі та побудові BI-дашбордів.
+🔭 Data analyst with a background in pharmaceutical R&D. I'm working with product metrics, A/B testing, cohort analysis, and building BI dashboards.
 
-**Стек:** `SQL (BigQuery, PostgreSQL)` • `Python (Pandas, SciPy, Plotly)` • `Tableau` • `Looker Studio` • `Excel / Google Sheets`
+**Tech stack:** `SQL (BigQuery, PostgreSQL)` • `Python (Pandas, SciPy, Plotly)` • `Tableau` • `Looker Studio` • `Excel / Google Sheets`
 
-📫 **Контакти:** [LinkedIn](посилання) • [Telegram](посилання) • [Tableau Public](посилання) • email@example.com
-<!--
-**ViktoriiaOsinnia/ViktoriiaOsinnia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📫 **Contacts:** [LinkedIn](посилання) • [Telegram](посилання) • [Tableau Public](посилання) • email@example.com
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
