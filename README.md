@@ -6,5 +6,5 @@
 
 **Tech stack:** `SQL (BigQuery, PostgreSQL)` • `Python (Pandas, NumPy, Plotly)` • `Tableau` • `Looker Studio` • `Excel / Google Sheets`
 
-📫 **Contacts:** [LinkedIn](www.linkedin.com/in/victoria-osinnia) • [Tableau Public]([посилання](https://public.tableau.com/app/profile/viktoriia.osinnia/vizzes)) • osinniaviktoriia@gmail.com
+📫 **Contacts:** [LinkedIn](https://www.linkedin.com/in/victoria-osinnia) • [Tableau Public](https://public.tableau.com/app/profile/viktoriia.osinnia/vizzes) • osinniaviktoriia@gmail.com
 
