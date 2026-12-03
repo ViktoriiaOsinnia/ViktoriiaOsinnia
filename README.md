@@ -1,5 +1,12 @@
 ## Hi there 👋
 
+# Вікторія Осіння — Data / Product Analyst
+
+Аналітик даних із бекграундом у фармацевтичному R&D. Спеціалізуюся на продуктових метриках, A/B-тестуванні, когортному аналізі та побудові BI-дашбордів.
+
+**Стек:** `SQL (BigQuery, PostgreSQL)` • `Python (Pandas, SciPy, Plotly)` • `Tableau` • `Looker Studio` • `Excel / Google Sheets`
+
+📫 **Контакти:** [LinkedIn](посилання) • [Telegram](посилання) • [Tableau Public](посилання) • email@example.com
 <!--
 **ViktoriiaOsinnia/ViktoriiaOsinnia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
